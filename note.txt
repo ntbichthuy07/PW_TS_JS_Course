@@ -1,5 +1,8 @@
-course: 
-https://anhtester.com/course/website-and-api-testing-automation-with-playwright-javascript-typescript-day-code-js-ts-tu-dau
+Summary: 
+https://anhtester.com/lesson/javascript-typescript-bai-9-typescript-trang-bi-giap-sat-cho-ninja-javascript
+
+https://anhtester.com/lesson/playwright-typescript-bai-1-cai-dat-playwright-typescript-va-tim-hieu-cac-khai-niem-cot-loi
+
 
 Records:
 https://drive.google.com/drive/u/2/folders/1eHmGb08XuTIg1zW2pECoXuP2whgcM7to  (JS TS )
@@ -7,9 +10,40 @@ https://drive.google.com/drive/u/2/folders/1jGXk2p9d5GLTFwnuwt_OptLlBQ-fNajz (Pl
 
 src:
 https://github.com/meomew-auto/JS_TS_BASIC
+https://github.com/meomew-auto/PW_TS
+
 
 -------------------------------------------------------------------------------------------
-command
+node install
+
+node -version
+
+ts install:
+
+npm install -g typescript
+npm install -g ts-node   //instal global
+ts-node
+a
+--> <repl>.ts:4:1 - error TS2304: Cannot find name 'â'. // install success
+Ctrl +d // exit
+
+npm i @faker-js/faker@9.6.0  // install thư viện fake data for testcase
+package-lock.json --> cố định version của package
+
+create file.ts
+tsc --init // create file tsconfig.json
+
+ts-node .\day10.ts  // run day10.ts
+
+root foler: 
+npx playwright test -> run test
+npx playwright codegen playwright.dev -> record
+
+import { format } from 'date-fns';
+import { faker } from '@faker-js/faker';
 
 
-
+Shift + Alt + ↓     →   Duplicate dòng xuống dưới
+Shift + Alt + ↑     →   Duplicate dòng lên trên
+Ctrl + F2           →   Multi-select tất cả occurrences
+Ctrl + D            →   Multi select từng cái	
